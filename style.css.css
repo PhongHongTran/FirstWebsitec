@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.topbar {
+    background: #0cb4a5;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu {
+    margin-left: 40px;
+}
+
+.menu a {
+    color: #fff;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    width: 1200px;
+    margin: auto;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 3fr 2fr 1.5fr;
+    gap: 25px;
+}
+
+/* CỘT TRÁI */
+.main-article img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.main-article h2 {
+    margin-top: 10px;
+}
+
+.block-title {
+    margin-top: 20px;
+    padding-bottom: 5px;
+    border-bottom: 3px solid #0cb4a5;
+}
+
+.life-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    margin-top: 15px;
+    gap: 15px;
+}
+
+.life-item img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.life-list a {
+    display: block;
+    padding: 6px 0;
+    border-bottom: 1px solid #ddd;
+    text-decoration: none;
+    color: #333;
+}
+
+.edu-grid {
+    display: grid;
+    grid-template-columns: 140px auto;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.edu-grid img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.edu-list {
+    margin-top: 10px;
+    padding-left: 18px;
+}
+
+.edu-list li {
+    margin-bottom: 8px;
+}
+
+.edu-list a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* CỘT GIỮA */
+.news-item img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.news-item p {
+    margin-top: 8px;
+}
+
+.news-small p {
+    background: #e8f7ff;
+    padding: 8px;
+    border-left: 4px solid #0cb4a5;
+    margin-bottom: 8px;
+}
+
+.box {
+    background: #fff;
+    padding: 12px;
+    margin-top: 15px;
+    border-left: 4px solid #0cb4a5;
+}
+
+/* CỘT PHẢI */
+.search-box input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+.side-news img {
+    width: 100%;
+    margin: 10px 0;
+    border-radius: 6px;
+}
+
+.stock p {
+    background: #fff;
+    padding: 8px;
+    margin: 6px 0;
+    border-left: 4px solid #0cb4a5;
+}
+
+.stock span {
+    font-weight: bold;
+}
